@@ -2,15 +2,15 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-25T21:38:27 IST" name="Suite" finished-at="2026-02-25T21:38:30 IST" duration-ms="3075">
+  <suite started-at="2026-02-25T23:22:44 IST" name="Suite" finished-at="2026-02-25T23:22:47 IST" duration-ms="3246">
     <groups>
       <group name="Regression">
         <method signature="TC1_AddingProduct.perform()[pri:0, instance:Test.TC1_AddingProduct@231f98ef]" name="perform" class="Test.TC1_AddingProduct"/>
       </group> <!-- Regression -->
     </groups>
-    <test started-at="2026-02-25T21:38:27 IST" name="TC1" finished-at="2026-02-25T21:38:30 IST" duration-ms="3075">
+    <test started-at="2026-02-25T23:22:44 IST" name="TC1" finished-at="2026-02-25T23:22:47 IST" duration-ms="3246">
       <class name="Test.TC1_AddingProduct">
-        <test-method is-config="true" signature="open(java.lang.String)[pri:0, instance:Test.TC1_AddingProduct@231f98ef]" started-at="2026-02-25T21:38:24 IST" name="open" finished-at="2026-02-25T21:38:27 IST" duration-ms="3235" status="PASS">
+        <test-method is-config="true" signature="open(java.lang.String)[pri:0, instance:Test.TC1_AddingProduct@231f98ef]" started-at="2026-02-25T23:22:40 IST" name="open" finished-at="2026-02-25T23:22:44 IST" duration-ms="3312" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -21,7 +21,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- open -->
-        <test-method signature="perform()[pri:0, instance:Test.TC1_AddingProduct@231f98ef]" started-at="2026-02-25T21:38:27 IST" name="perform" finished-at="2026-02-25T21:38:30 IST" duration-ms="2851" status="PASS">
+        <test-method signature="perform()[pri:0, instance:Test.TC1_AddingProduct@231f98ef]" started-at="2026-02-25T23:22:44 IST" name="perform" finished-at="2026-02-25T23:22:47 IST" duration-ms="3047" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- perform -->
